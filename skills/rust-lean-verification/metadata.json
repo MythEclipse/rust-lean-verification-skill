@@ -1,0 +1,21 @@
+{
+  "name": "rust-lean-verification",
+  "version": "0.2.0",
+  "date": "2026-12-15",
+  "author": "Hermes Agent",
+  "abstract": "Agent Skill for proving Rust functions correct with Charon, Aeneas and Lean 4.",
+  "skill": "rust-lean-verification",
+  "toolchain": {
+    "lean": "leanprover/lean4:v4.36.0",
+    "aeneas": "nightly-2026.12.15-b89ab1e",
+    "charon": "0.1.341",
+    "rust": "nightly-2026-11-25"
+  },
+  "upstream": {
+    "lean": "https://lean-lang.org/",
+    "charon": "https://github.com/AeneasVerif/charon",
+    "aeneas": "https://github.com/AeneasVerif/aeneas",
+    "releases": "https://github.com/AeneasVerif/aeneas/releases",
+    "content-verified": "2026-12-15"
+  }
+}

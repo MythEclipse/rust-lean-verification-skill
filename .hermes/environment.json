@@ -1,0 +1,19 @@
+{
+  "name": "rust-lean-verification skill",
+  "kind": "docs",
+  "bootstrap": [],
+  "build": [
+    "bash -n scripts/install-toolchain.sh",
+    "bash -n scripts/verify.sh",
+    "jq -e . skills/rust-lean-verification/metadata.json > /dev/null"
+  ],
+  "test": [
+    "bash scripts/verify.sh"
+  ],
+  "start": null,
+  "port": null,
+  "readinessPath": null,
+  "evidence": [
+    "No compiler: this repo ships Markdown, JSON and shell scripts"
+  ]
+}
